@@ -1,0 +1,18 @@
+{
+  "client_id": "https://ernestoespilopez-zelvia.github.io/astra-mcp-client-metadata/client.json",
+  "client_name": "Astra - DeepSeek Harness",
+  "redirect_uris": [
+    "http://127.0.0.1:56100/mcp/oauth/callback/bb4526663969532bb96dee95cdd67c6f4960f2060043f3cb9e0fcab7b041b774",
+    "http://127.0.0.1/mcp/oauth/callback/bb4526663969532bb96dee95cdd67c6f4960f2060043f3cb9e0fcab7b041b774",
+    "http://localhost:56100/mcp/oauth/callback/bb4526663969532bb96dee95cdd67c6f4960f2060043f3cb9e0fcab7b041b774",
+    "http://localhost/mcp/oauth/callback/bb4526663969532bb96dee95cdd67c6f4960f2060043f3cb9e0fcab7b041b774"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
